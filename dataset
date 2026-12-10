@@ -1,1 +1,34 @@
 
+# Dataset Information
+
+## Dataset Name
+
+Phishing Site URLs
+
+## Source
+
+The research study uses a publicly available dataset hosted on Kaggle.
+
+Dataset source: https://www.kaggle.com/datasets/taruntiwarihp/phishing-site-urls
+
+## Dataset Description
+
+The dataset contains URL samples categorized for phishing URL detection research.
+
+The study uses:
+
+- 507,100 URL records.
+- 31 extracted features.
+- Lexical URL characteristics.
+- Domain-structure attributes.
+- Top-level-domain indicators.
+
+## Dataset Usage
+
+The dataset is used to investigate machine learning approaches for distinguishing phishing URLs from legitimate URLs.
+
+## Important Note
+
+The dataset itself is not included in this repository.
+
+Please refer to the original Kaggle source for dataset access, licensing information, and usage conditions.
