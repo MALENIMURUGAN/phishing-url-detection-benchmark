@@ -1,0 +1,40 @@
+# Research Documentation
+
+This folder is intended to maintain documentation related to the phishing URL detection research project.
+
+## Research Areas
+
+### 1. Feature Engineering
+
+The study considers URL-based features, including:
+
+- URL length and structure.
+- Special character patterns.
+- Digit ratios.
+- Suspicious keywords.
+- Domain-related attributes.
+- Top-level-domain indicators.
+
+### 2. Machine Learning Models
+
+The research evaluates:
+
+- Logistic Regression
+- Random Forest
+- XGBoost
+
+### 3. Performance Evaluation
+
+Model performance is studied using accuracy, precision, recall, F1-score, and ROC-AUC.
+
+### 4. Generalization Analysis
+
+The research investigates the impact of shared hosts between training and testing data and discusses the importance of evaluating performance on unseen hosts.
+
+### 5. Deployment Considerations
+
+The study discusses potential deployment considerations, including prediction efficiency, model reliability, and security requirements.
+
+## Documentation Status
+
+This folder currently provides a summary of the research areas. Additional documentation may be added as the project progresses.
